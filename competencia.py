@@ -41,7 +41,7 @@ class Environment:
         self.deadline = 0.0
         self.initial_level = None
         # Primero la solución precalculada (algoritmo 2); si no aplica o falla, búsqueda (algoritmo 1).
-        self.use_algorithm_1 = True
+        self.use_algorithm_1 = False
 
     def run(self) -> int:
         try:
